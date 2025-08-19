@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cela-app/static/css/main.ad4bbdcc.css",
+    "main.js": "/cela-app/static/js/main.6c32fc52.js",
+    "static/js/453.67270d2e.chunk.js": "/cela-app/static/js/453.67270d2e.chunk.js",
+    "index.html": "/cela-app/index.html",
+    "main.ad4bbdcc.css.map": "/cela-app/static/css/main.ad4bbdcc.css.map",
+    "main.6c32fc52.js.map": "/cela-app/static/js/main.6c32fc52.js.map",
+    "453.67270d2e.chunk.js.map": "/cela-app/static/js/453.67270d2e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ad4bbdcc.css",
+    "static/js/main.6c32fc52.js"
+  ]
+}
